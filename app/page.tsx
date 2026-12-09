@@ -3,7 +3,7 @@ export default function Home() {
 return (
 <main className="p-8">
 <h1 className="text-3xl font-bold">
-Hi, I&apos;m Lawrence Caycay
+Hi, Im Lawrence Caycay
 </h1>
 <p className="mt-2">
 Welcome to my home page.
